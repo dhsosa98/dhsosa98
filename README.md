@@ -2,7 +2,7 @@
 <h1 align="center">Hey, I'm Diego Sosa 👋</h1>
 
 <h3 align="center">
-AI Lab Lead @ Promtior · Founder @ Amvy
+Founder @ AMVY · AI Lab Lead @ Promtior · AI Engineer
 </h3>
 
 <p align="center">
@@ -10,67 +10,102 @@ Building the infrastructure for a multiplayer, agentic future.
 </p>
 
 <p align="center">
+  <a href="https://amvy.ai">AMVY</a> •
   <a href="https://promtior.ai">Promtior</a> •
-  <a href="https://amvy.ai">Amvy</a> •
-  <a href="https://linkedin.com/in/diego-horacio-sosa-08404b155">LinkedIn</a>
+  <a href="https://linkedin.com/in/diego-horacio-sosa-08404b155">LinkedIn</a> •
+  <a href="mailto:diego.sosa@amvy.ai">Email</a>
 </p>
 
 ---
 
 ### About me
 
-I'm an AI engineer, technical leader, and founder based in Argentina, working at the intersection of agentic systems, distributed architecture, and human-AI collaboration.
+I'm a founder, AI technical leader, and hands-on software engineer focused on building reliable, scalable, and governable AI systems that solve real-world problems.
 
-- 🔬 **AI Lab Lead at [Promtior](https://promtior.ai)** — Leading AI engineering teams and architecting enterprise-grade AI systems.
-- 🚀 **Founder of [Amvy](https://amvy.ai)** — Building the Company Harness for the agentic era.
-- 🧠 Focused on agent harness engineering, context engineering, and organizational intelligence.
-- 🎓 Information Systems Engineering at UTN.
+- 🚀 **Founder of [AMVY](https://amvy.ai)** — Multiplayer AI agents for real work.
+- 🔬 **AI Lab Lead at [Promtior](https://promtior.ai)** — Leading the core AI engineering team, defining technical standards, mentoring engineers, and architecting enterprise AI systems.
+- ⚡ Led **11+ AI projects** across multiple industries, from discovery and architecture to implementation, evaluation, and production delivery.
+- 🌎 Delivered AI solutions for organizations including **Itaú, Trafilea, UPM, Infocorp, Tienda Inglesa, and Blue Cross**.
 - 🏅 Claude Certified Architect – Foundations.
+- 🎓 Information Systems Engineering at UTN, Argentina.
 
-### What I'm building
+---
 
-**[Amvy](https://amvy.ai) — Multiplayer AI for real work.**
+### Building AMVY
 
-I believe the future of AI is not about isolated assistants, but about interconnected systems where humans and agents collaborate, share knowledge, learn from organizational processes, and continuously improve their outcomes.
+**[AMVY](https://amvy.ai) — Multiplayer AI agents for real work.**
 
-I'm building the infrastructure to make that possible: an interoperable, adaptable, and secure Company Harness.
+I'm building a Company Harness: an interoperable infrastructure layer that enables humans and AI agents to collaborate, share context, learn from organizational processes, and deliver measurable outcomes.
 
-### What I'm exploring
+I believe the future of work isn't about isolated AI assistants or disconnected automations. It's about organizations where intelligence is collaborative, contextual, proactive, and continuously improving.
 
-- Agent Harness Engineering
-- Multi-Agent Systems & Orchestration
-- Context Engineering & Organizational Memory
-- Self-Improving Agents & Continual Learning
-- Proactive & Event-Driven Agents
-- Multiplayer AI & Human-Agent Collaboration
-- MCP, A2A & Agent Interoperability
-- AI Governance, Evaluation & Observability
-- Distributed Systems & AI Infrastructure
-- Adaptive & Generative User Interfaces
+My focus is on making that future possible through:
 
-### Technologies
+- Multiplayer human-agent collaboration
+- Interoperable agent harnesses
+- Organizational memory and context engineering
+- Proactive and event-driven agents
+- Continuous learning and self-improvement
+- Agent governance, evaluation, and observability
+- Model and infrastructure independence
+
+**The future of AI is multiplayer.**
+
+---
+
+### Areas of expertise
+
+- **Agentic AI:** Multi-agent architectures, agent harnesses, orchestration, RAG, and context engineering.
+- **AI Infrastructure:** Memory systems, sandboxing, guardrails, evaluation, observability, and agent runtimes.
+- **Interoperability:** MCP, A2A, enterprise integrations, and model-agnostic architectures.
+- **Software Engineering:** Distributed systems, event-driven architectures, APIs, and full-stack development.
+- **Technical Leadership:** AI engineering standards, system design, mentoring, and production delivery.
+- **Cloud Engineering:** Scalable and secure architectures across Azure and AWS.
+
+### Tech stack
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,ts,react,nextjs,vite,fastapi,postgres,redis,rabbitmq,docker,kubernetes,azure,aws,terraform,linux,git&perline=8" />
+  <img src="https://skillicons.dev/icons?i=python,typescript,fastapi,react,nextjs,vite,nodejs,postgres,redis,rabbitmq,docker,kubernetes,azure,aws,terraform,linux,git,github&perline=9" />
 </p>
 
-**Agentic AI**
+**AI & Agentic Frameworks**
 
-LangGraph · LangChain · Deep Agents · Microsoft Agent Framework · Semantic Kernel · MCP · A2A
+LangGraph · LangChain · Deep Agents · Semantic Kernel · Microsoft Agent Framework
 
-**Observability & Data Infrastructure**
+**Protocols & Interoperability**
 
-OpenTelemetry · Langfuse · MLflow · ClickHouse · PostgreSQL · Azure AI Search
+MCP · A2A · REST · SSE · Webhooks
 
+**Observability & Evaluation**
+
+OpenTelemetry · Langfuse · MLflow · ClickHouse
+
+**Data & Retrieval**
+
+PostgreSQL · Azure AI Search · Redis · Redshift · Vector Databases
+
+---
+
+### Currently exploring
+
+- Company Harnesses & Organizational Intelligence
+- Self-Improving Agentic Systems
+- Agent Memory & Continual Learning
+- Multiplayer AI
+- Adaptive & Generative Interfaces
+- Agent Interoperability
+- Autonomous Agents & Long-Term Ownership
+
+---
 
 ### Let's connect
 
 <p align="left">
+  <a href="https://amvy.ai">
+    <img src="https://img.shields.io/badge/AMVY-59B9E0?style=for-the-badge&logoColor=white" />
+  </a>
   <a href="https://linkedin.com/in/diego-horacio-sosa-08404b155">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://amvy.ai">
-    <img src="https://img.shields.io/badge/Amvy-59B9E0?style=for-the-badge&logoColor=white" />
   </a>
   <a href="mailto:diego.sosa@amvy.ai">
     <img src="https://img.shields.io/badge/Email-333333?style=for-the-badge&logo=gmail&logoColor=white" />
@@ -80,10 +115,5 @@ OpenTelemetry · Langfuse · MLflow · ClickHouse · PostgreSQL · Azure AI Sear
 ---
 
 <p align="center">
-  <i>The future of AI is multiplayer.</i>
-</p>
----
-
-<p align="center">
-  <i>The future of AI is multiplayer.</i>
+  <i>Intelligence should not be isolated. It should be collaborative.</i>
 </p>
