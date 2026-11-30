@@ -1,73 +1,72 @@
-<h1 align="center">Hi People 👋! I'm Diego Sosa</h1>
-<h3 align="center"> A Fullstack Developer from Argentina</h3>
 
-- I’m currently in the last year of information systems engineering 💻
+<h1 align="center">Hey there 👋, I'm Diego Sosa</h1>
 
-- I’m currently specializing in **Magento with PHP** and **React Native** 📘 
+<h3 align="center">
+AI Tech Lead · AI Systems Engineer · Founder of Amvy
+</h3>
 
-- I'm currently working in my portfolio 📋
+<p align="center">
+Building the infrastructure for a collaborative, agentic future.
+</p>
 
-- I’m a proactive person and eager to learn 😁
+---
 
-- How to reach me [My email](mailto:dhsosa98@gmail.com)  📫 
+### 🚀 About me
 
-<h3 align="left">Connect with me:</h3>
+- 🧠 AI Tech Lead, designing and leading the development of enterprise-grade AI systems.
+- ⚡ Founder of [Amvy](https://amvy.ai), building a Company Harness for the agentic era.
+- 🤖 Specialized in multi-agent architectures, agent harnesses, context engineering and AI infrastructure.
+- 🎓 Information Systems Engineering — UTN, Argentina.
+- 📜 Claude Certified Architect – Foundations.
+- 🌎 Based in Argentina, building for the world.
+
+### 🔭 What I'm building
+
+I'm currently building **Amvy**, an interoperable AI platform designed to help organizations work alongside intelligent agents.
+
+My vision is to enable organizations to build, operate and continuously improve AI agents that understand their context, collaborate with humans and other agents, learn from organizational processes, and deliver measurable outcomes.
+
+**Multiplayer AI for real work.**
+
+🌐 [amvy.ai](https://amvy.ai)
+
+### 💡 Areas of interest
+
+- Agent Harness Engineering
+- Multi-Agent Systems
+- Context Engineering & Organizational Memory
+- Continual Learning & Self-Improving Agents
+- Model Context Protocol (MCP) & Agent-to-Agent (A2A)
+- Human-Agent Collaboration
+- AI Governance, Security & Observability
+- Distributed Systems & Cloud Architecture
+
+### 🛠️ Technologies
+
 <p align="left">
-<a href="https://linkedin.com/in/diego-horacio-sosa-08404b155" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="dhsosa98" height="30" width="40" /></a>
+  <img src="https://skillicons.dev/icons?i=python,ts,react,nextjs,vite,fastapi,postgres,redis,rabbitmq,docker,kubernetes,azure,aws,terraform,git,github,linux&perline=9" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
+**AI & Agentic Engineering**
+
+LangGraph · LangChain · Deep Agents · Semantic Kernel · Microsoft Agent Framework · MCP · A2A · Langfuse · OpenTelemetry
+
+### 🌐 Connect with me
+
 <p align="left">
-<a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> 
-</a>
-<a href="https://redux.js.org" target="_blank"> 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/>
-</a>
-<a href="https://expressjs.com" target="_blank" rel="noreferrer"> 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> 
-</a> 
-<a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> 
-<img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> 
-</a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> 
-<img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/>
-</a> 
-<a href="https://heroku.com" target="_blank" rel="noreferrer"> 
-<img src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg" alt="heroku" width="40" height="40"/>
-</a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/>
-</a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/>
-</a>
-<a href="https://nodejs.org" target="_blank" rel="noreferrer">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/>
-</a> 
-<a href="https://www.mongodb.com/" target="_blank"> 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> 
-</a> 
-<a href="https://www.mysql.com/" target="_blank"> 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/>
-</a>
-<a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> 
-</a> 
-<a href="https://reactjs.org/" target="_blank" rel="noreferrer"> 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> 
-</a> 
-<a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> 
-</a>
+  <a href="https://linkedin.com/in/diego-horacio-sosa-08404b155">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://amvy.ai">
+    <img src="https://img.shields.io/badge/Amvy-59B9E0?style=for-the-badge&logoColor=white" />
+  </a>
+  <a href="mailto:dhsosa98@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
 </p>
 
-<p align="left"> 
-<img src="https://komarev.com/ghpvc/?username=dhsosa98&label=Profile%20views&color=143ac2&style=flat" alt="dhsosa98" />
-</p>
-<p align="left"> 
-<a href="https://github.com/ryo-ma/github-profile-trophy">
-<img src="https://github-profile-trophy.vercel.app/?username=dhsosa98" alt="dhsosa98" />
-</a> 
-</p>
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=dhsosa98&show_icons=true&locale=en&layout=compact" alt="dhsosa98" /></p>
+---
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=dhsosa98&show_icons=true&locale=en" alt="dhsosa98" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=dhsosa98&theme=dark" alt="dhsosa98" /></p>
+<p align="center">
+  <i>The future of AI isn't just intelligent. It's collaborative.</i>
+</p>
