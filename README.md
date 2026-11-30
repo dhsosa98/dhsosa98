@@ -1,57 +1,69 @@
 
-<h1 align="center">Hey there 👋, I'm Diego Sosa</h1>
+<h1 align="center">Hey, I'm Diego Sosa 👋</h1>
 
 <h3 align="center">
-AI Tech Lead · AI Systems Engineer · Founder of Amvy
+AI Lab Lead @ Promtior · Founder @ Amvy
 </h3>
 
 <p align="center">
-Building the infrastructure for a collaborative, agentic future.
+Building the infrastructure for a multiplayer, agentic future.
+</p>
+
+<p align="center">
+  <a href="https://promtior.ai">Promtior</a> •
+  <a href="https://amvy.ai">Amvy</a> •
+  <a href="https://linkedin.com/in/diego-horacio-sosa-08404b155">LinkedIn</a>
 </p>
 
 ---
 
-### 🚀 About me
+### About me
 
-- 🧠 AI Tech Lead, designing and leading the development of enterprise-grade AI systems.
-- ⚡ Founder of [Amvy](https://amvy.ai), building a Company Harness for the agentic era.
-- 🤖 Specialized in multi-agent architectures, agent harnesses, context engineering and AI infrastructure.
-- 🎓 Information Systems Engineering — UTN, Argentina.
-- 📜 Claude Certified Architect – Foundations.
-- 🌎 Based in Argentina, building for the world.
+I'm an AI engineer, technical leader, and founder based in Argentina, working at the intersection of agentic systems, distributed architecture, and human-AI collaboration.
 
-### 🔭 What I'm building
+- 🔬 **AI Lab Lead at [Promtior](https://promtior.ai)** — Leading AI engineering teams and architecting enterprise-grade AI systems.
+- 🚀 **Founder of [Amvy](https://amvy.ai)** — Building the Company Harness for the agentic era.
+- 🧠 Focused on agent harness engineering, context engineering, and organizational intelligence.
+- 🎓 Information Systems Engineering at UTN.
+- 🏅 Claude Certified Architect – Foundations.
 
-I'm currently building **Amvy**, an interoperable AI platform designed to help organizations work alongside intelligent agents.
+### What I'm building
 
-My vision is to enable organizations to build, operate and continuously improve AI agents that understand their context, collaborate with humans and other agents, learn from organizational processes, and deliver measurable outcomes.
+**[Amvy](https://amvy.ai) — Multiplayer AI for real work.**
 
-**Multiplayer AI for real work.**
+I believe the future of AI is not about isolated assistants, but about interconnected systems where humans and agents collaborate, share knowledge, learn from organizational processes, and continuously improve their outcomes.
 
-🌐 [amvy.ai](https://amvy.ai)
+I'm building the infrastructure to make that possible: an interoperable, adaptable, and secure Company Harness.
 
-### 💡 Areas of interest
+### What I'm exploring
 
 - Agent Harness Engineering
-- Multi-Agent Systems
+- Multi-Agent Systems & Orchestration
 - Context Engineering & Organizational Memory
-- Continual Learning & Self-Improving Agents
-- Model Context Protocol (MCP) & Agent-to-Agent (A2A)
-- Human-Agent Collaboration
-- AI Governance, Security & Observability
-- Distributed Systems & Cloud Architecture
+- Self-Improving Agents & Continual Learning
+- Proactive & Event-Driven Agents
+- Multiplayer AI & Human-Agent Collaboration
+- MCP, A2A & Agent Interoperability
+- AI Governance, Evaluation & Observability
+- Distributed Systems & AI Infrastructure
+- Adaptive & Generative User Interfaces
 
-### 🛠️ Technologies
+### Technologies
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,ts,react,nextjs,vite,fastapi,postgres,redis,rabbitmq,docker,kubernetes,azure,aws,terraform,git,github,linux&perline=9" />
+  <img src="https://skillicons.dev/icons?i=python,ts,react,nextjs,vite,fastapi,postgres,redis,rabbitmq,docker,kubernetes,azure,aws,terraform,linux,git&perline=8" />
 </p>
 
-**AI & Agentic Engineering**
+**Agentic AI**
 
-LangGraph · LangChain · Deep Agents · Semantic Kernel · Microsoft Agent Framework · MCP · A2A · Langfuse · OpenTelemetry
+LangGraph · LangChain · Deep Agents · Microsoft Agent Framework · Semantic Kernel · MCP · A2A
 
-### 🌐 Connect with me
+**Observability & Data Infrastructure**
+
+OpenTelemetry · Langfuse · MLflow · ClickHouse · PostgreSQL · Azure AI Search
+
+
+### Let's connect
 
 <p align="left">
   <a href="https://linkedin.com/in/diego-horacio-sosa-08404b155">
@@ -60,13 +72,18 @@ LangGraph · LangChain · Deep Agents · Semantic Kernel · Microsoft Agent Fram
   <a href="https://amvy.ai">
     <img src="https://img.shields.io/badge/Amvy-59B9E0?style=for-the-badge&logoColor=white" />
   </a>
-  <a href="mailto:dhsosa98@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  <a href="mailto:diego.sosa@amvy.ai">
+    <img src="https://img.shields.io/badge/Email-333333?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
 
 ---
 
 <p align="center">
-  <i>The future of AI isn't just intelligent. It's collaborative.</i>
+  <i>The future of AI is multiplayer.</i>
+</p>
+---
+
+<p align="center">
+  <i>The future of AI is multiplayer.</i>
 </p>
